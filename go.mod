@@ -1,8 +1,3 @@
-module wxcloudrun-golang
+module github.com/yuchenye90/wxytg
 
-go 1.16
-
-require (
-	gorm.io/driver/mysql v1.1.2
-	gorm.io/gorm v1.21.16
-)
+go 1.15
